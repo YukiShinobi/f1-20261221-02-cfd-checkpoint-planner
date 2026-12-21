@@ -1,0 +1,10 @@
+{
+  "compute_s": 1000,
+  "write_s": 20,
+  "restart_s": 10,
+  "restore_s": 25,
+  "checkpoint_mib": 512,
+  "intervals_s": [100, 150, 200, 250, 300, 400, 500, 600, 750],
+  "deadline_s": 1800,
+  "write_budget_mib": 4096
+}
