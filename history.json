@@ -1,0 +1,6 @@
+[
+  {"id":"quiet","weight":6,"horizon_s":3600,"outages":[]},
+  {"id":"mid","weight":2,"horizon_s":3600,"outages":[[460,520],[420,480]]},
+  {"id":"late","weight":2,"horizon_s":3600,"outages":[[910,960]]},
+  {"id":"repeated","weight":1,"horizon_s":3600,"outages":[[220,260],[280,300],[760,815]]}
+]
